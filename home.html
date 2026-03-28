@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{primary:'#7165D8',lavender:'#E8E6F9',accent:'#FF8BA8',warn:'#EF4444'},boxShadow:{soft:'0 12px 40px -12px rgba(113,101,216,0.14), 0 4px 14px rgba(0,0,0,0.06)'}}}}</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles/theme.css">
+</head>
+<body class="app-page min-h-full text-[14px] text-gray-900">
+<header class="app-header pt-12 pb-2 px-4">
+  <h1 class="text-[18px] font-bold text-center">发起匹配</h1>
+</header>
+<main class="p-4 space-y-4 pb-32">
+  <section class="app-card p-4">
+    <p class="text-[12px] text-gray-500 mb-2">健身房</p>
+    <div class="flex items-center justify-between">
+      <span class="font-medium">威尔士·徐汇店</span>
+      <i class="fa-solid fa-chevron-right text-gray-400 text-[12px]"></i>
+    </div>
+  </section>
+  <section class="app-card p-4 bg-white">
+    <p class="text-[12px] text-gray-500 mb-3">时间</p>
+    <div class="flex gap-2 mb-3">
+      <button type="button" class="flex-1 h-10 rounded-xl bg-primary text-white text-[14px] font-medium shadow-soft">今天</button>
+      <button type="button" class="flex-1 h-10 rounded-xl border border-primary/40 text-primary bg-lavender/50 text-[14px] font-medium">明天</button>
+    </div>
+    <div class="flex flex-wrap gap-2">
+      <span class="px-3 py-2 rounded-xl bg-lavender text-primary text-[12px] font-semibold ring-2 ring-primary/25">18:00–20:00</span>
+      <span class="px-3 py-2 rounded-xl bg-white text-gray-600 text-[12px] border border-gray-100 shadow-sm">19:00–21:00</span>
+      <span class="px-3 py-2 rounded-xl bg-white text-gray-600 text-[12px] border border-gray-100 shadow-sm">20:00–22:00</span>
+    </div>
+  </section>
+  <section class="app-card p-4">
+    <p class="text-[12px] text-gray-500 mb-3">训练类型</p>
+    <div class="flex gap-2">
+      <span class="flex-1 text-center py-2.5 rounded-xl bg-[#FFF4ED] text-[#C2410C] border border-orange-200/70 text-[14px] font-semibold">减脂</span>
+      <span class="flex-1 text-center py-2.5 rounded-xl bg-[#EFF6FF] text-gray-600 border border-blue-100/80 text-[14px]">增肌</span>
+      <span class="flex-1 text-center py-2.5 rounded-xl bg-[#FEF9C3] text-gray-600 border border-yellow-200/70 text-[14px]">随意</span>
+    </div>
+  </section>
+</main>
+<div class="fixed bottom-0 left-0 right-0 z-40 p-4 pb-6 app-tabbar space-y-3">
+  <a href="match-list.html" class="flex h-12 items-center justify-center rounded-xl bg-primary text-white font-medium text-[15px] shadow-[0_12px_32px_-8px_rgba(113,101,216,0.45)]">开始匹配</a>
+  <div class="flex justify-center gap-8 text-[12px] text-gray-500">
+    <span class="text-primary font-semibold">发起匹配</span>
+    <a href="me.html" class="hover:text-primary transition-colors">我的</a>
+  </div>
+</div>
+</body>
+</html>

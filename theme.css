@@ -1,0 +1,51 @@
+/* 全局视觉：紫 #7165D8 + 薰衣草 #E8E6F9 + 珊瑚点缀（对齐参考 UI Kit） */
+:root {
+  --primary: #7165d8;
+  --lavender: #e8e6f9;
+  --accent: #ff8ba8;
+  --bg: #fafafc;
+}
+body.app-page {
+  background-color: var(--bg);
+  isolation: isolate;
+}
+body.app-page::before,
+body.app-page::after {
+  content: "";
+  position: fixed;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: 50%;
+}
+body.app-page::before {
+  width: 260px;
+  height: 260px;
+  top: -80px;
+  left: -100px;
+  background: radial-gradient(circle at 35% 35%, #e8e6f9 0%, rgba(232, 230, 249, 0.25) 52%, transparent 72%);
+}
+body.app-page::after {
+  width: 220px;
+  height: 220px;
+  bottom: 120px;
+  right: -80px;
+  background: radial-gradient(circle at 65% 65%, #ede9fe 0%, rgba(237, 233, 254, 0.35) 58%, transparent 78%);
+}
+.app-header {
+  background: rgba(255, 255, 255, 0.9);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(113, 101, 216, 0.12);
+}
+.app-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 12px 40px -14px rgba(113, 101, 216, 0.16), 0 4px 16px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(113, 101, 216, 0.09);
+}
+.app-tabbar {
+  background: rgba(255, 255, 255, 0.94);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid rgba(113, 101, 216, 0.1);
+}

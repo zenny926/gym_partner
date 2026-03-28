@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{primary:'#7165D8',lavender:'#E8E6F9',ok:'#5BB98C'},boxShadow:{soft:'0 12px 40px -12px rgba(113,101,216,0.14), 0 4px 14px rgba(0,0,0,0.06)'}}}}</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles/theme.css">
+</head>
+<body class="app-page min-h-full text-[14px]">
+<header class="app-header pt-12 pb-2 px-4 flex items-center gap-3">
+  <a href="home.html" class="text-gray-600 w-8"><i class="fa-solid fa-chevron-left"></i></a>
+  <h1 class="text-[18px] font-bold flex-1 text-center pr-8">匹配列表</h1>
+</header>
+<main class="p-4 space-y-3">
+  <p class="text-[12px] text-gray-500 px-1">今晚 18:00–20:00 · 减脂</p>
+  <a href="buddy-detail.html" class="block app-card p-4 active:opacity-95 transition-opacity">
+    <div class="flex gap-3">
+      <img src="https://images.unsplash.com/photo-1548691905-57c90bb7a1e8?w=200&h=200&fit=crop" alt="" class="w-14 h-14 rounded-2xl object-cover shadow-sm">
+      <div class="flex-1 min-w-0">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-bold text-[16px] text-gray-900">阿晨</span>
+          <span class="text-[12px] text-primary font-medium whitespace-nowrap">时间接近</span>
+        </div>
+        <p class="text-[12px] text-gray-500 mt-1">18:00–20:30</p>
+        <div class="flex gap-2 mt-2">
+          <span class="text-[11px] px-2 py-0.5 rounded-full bg-lavender text-primary font-medium">相同目标</span>
+          <span class="text-[11px] px-2 py-0.5 rounded-full bg-gray-100 text-gray-600">时间重合</span>
+        </div>
+      </div>
+    </div>
+  </a>
+  <a href="buddy-detail.html" class="block app-card p-4">
+    <div class="flex gap-3">
+      <img src="https://images.unsplash.com/photo-1738690228108-fb39ea0f5e31?w=200&h=200&fit=crop" alt="" class="w-14 h-14 rounded-2xl object-cover shadow-sm">
+      <div class="flex-1">
+        <div class="flex items-center justify-between">
+          <span class="font-bold text-[16px]">小雨</span>
+          <span class="text-[12px] text-gray-400">减脂</span>
+        </div>
+        <p class="text-[12px] text-gray-500 mt-1">17:30–19:30</p>
+        <span class="inline-block text-[11px] mt-2 px-2 py-0.5 rounded-full bg-gray-100 text-gray-600">时间重合</span>
+      </div>
+    </div>
+  </a>
+  <a href="buddy-detail.html" class="block app-card p-4">
+    <div class="flex gap-3">
+      <img src="https://images.unsplash.com/photo-1567014370889-d2ff45da9cbb?w=200&h=200&fit=crop" alt="" class="w-14 h-14 rounded-2xl object-cover shadow-sm">
+      <div class="flex-1">
+        <div class="flex items-center justify-between">
+          <span class="font-bold text-[16px]">老周</span>
+          <span class="text-[12px] text-gray-400">随意</span>
+        </div>
+        <p class="text-[12px] text-gray-500 mt-1">19:00–21:00</p>
+      </div>
+    </div>
+  </a>
+</main>
+</body>
+</html>

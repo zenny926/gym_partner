@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{primary:'#7165D8',lavender:'#E8E6F9',accent:'#FF8BA8'}}}}</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles/theme.css">
+</head>
+<body class="app-page min-h-full text-[14px] pb-24">
+<header class="app-header pt-12 pb-3 px-4">
+  <h1 class="text-[18px] font-bold text-center">我的</h1>
+</header>
+<main class="p-4 space-y-3">
+  <div class="app-card p-4 flex items-center gap-4">
+    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&h=200&fit=crop" alt="" class="w-16 h-16 rounded-2xl object-cover ring-2 ring-lavender">
+    <div>
+      <p class="text-[18px] font-bold">小林</p>
+      <p class="text-[12px] text-gray-500 mt-0.5">编辑资料 <i class="fa-solid fa-chevron-right text-[10px]"></i></p>
+    </div>
+  </div>
+  <a href="matched.html" class="flex items-center justify-between app-card p-4 active:opacity-90">
+    <span class="flex items-center gap-3 text-gray-800 font-semibold"><i class="fa-solid fa-handshake text-primary"></i>我的搭子</span>
+    <span class="text-[12px] text-gray-500">已匹配 2 人 <i class="fa-solid fa-chevron-right text-[10px] text-primary/50"></i></span>
+  </a>
+  <section class="app-card divide-y divide-lavender/60 overflow-hidden">
+    <div class="flex items-center justify-between p-4">
+      <span class="text-gray-600">性别</span>
+      <span class="text-gray-400 text-[12px]">未填写 <i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+    </div>
+    <div class="flex items-center justify-between p-4">
+      <span class="text-gray-600">健身目标</span>
+      <span class="text-primary font-semibold">减脂 <i class="fa-solid fa-chevron-right text-[10px] text-gray-300"></i></span>
+    </div>
+  </section>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 z-40 app-tabbar flex justify-around py-2 pb-5 text-[11px] text-gray-400">
+  <a href="home.html" class="flex flex-col items-center gap-0.5 w-16 rounded-xl py-1"><i class="fa-solid fa-fire-flame-curved text-lg"></i>匹配</a>
+  <span class="flex flex-col items-center gap-0.5 w-16 text-primary font-semibold rounded-xl py-1 bg-lavender/40"><i class="fa-solid fa-user text-lg"></i>我的</span>
+</nav>
+</body>
+</html>

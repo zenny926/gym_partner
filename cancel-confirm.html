@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{primary:'#7165D8',lavender:'#E8E6F9',warn:'#EF4444'},boxShadow:{soft:'0 12px 40px -12px rgba(113,101,216,0.14), 0 4px 14px rgba(0,0,0,0.06)'}}}}</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles/theme.css">
+</head>
+<body class="app-page min-h-full text-[14px] flex flex-col bg-primary/20">
+<a href="chat.html" class="absolute top-12 left-3 text-primary z-20 w-10 h-10 flex items-center justify-center rounded-xl bg-white/80 shadow-sm"><i class="fa-solid fa-chevron-left"></i></a>
+<main class="flex-1 flex items-center justify-center p-4 pt-20">
+  <div class="app-card p-6 w-full max-w-[300px]">
+    <p class="text-[18px] font-bold text-center">确认取消搭子？</p>
+    <p class="text-[12px] text-gray-500 text-center mt-2 leading-relaxed">取消后本次匹配结束</p>
+    <div class="mt-6 space-y-3">
+      <a href="home.html" class="flex h-12 items-center justify-center rounded-xl bg-warn text-white font-semibold shadow-soft">确认取消</a>
+      <a href="chat.html" class="flex h-12 items-center justify-center rounded-xl bg-lavender text-primary font-semibold border border-primary/20">再想想</a>
+    </div>
+  </div>
+</main>
+</body>
+</html>

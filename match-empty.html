@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{primary:'#7165D8',lavender:'#E8E6F9'},boxShadow:{soft:'0 12px 40px -12px rgba(113,101,216,0.14), 0 4px 14px rgba(0,0,0,0.06)'}}}}</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles/theme.css">
+</head>
+<body class="app-page min-h-full text-[14px]">
+<header class="app-header pt-12 pb-2 px-4 flex items-center gap-3">
+  <a href="home.html" class="text-gray-600 w-8"><i class="fa-solid fa-chevron-left"></i></a>
+  <h1 class="text-[18px] font-bold flex-1 text-center pr-8">匹配列表</h1>
+</header>
+<main class="p-6 flex flex-col items-center text-center pt-14">
+  <div class="relative mb-5">
+    <span class="absolute -top-1 -right-1 w-3 h-3 rounded-full bg-accent opacity-90" aria-hidden="true"></span>
+    <img src="https://images.pexels.com/photos/416475/pexels-photo-416475.jpeg?auto=compress&cs=tinysrgb&w=240&h=240&fit=crop" alt="" class="w-28 h-28 rounded-2xl object-cover shadow-soft ring-4 ring-lavender/50">
+  </div>
+  <p class="text-[18px] font-bold text-gray-900">暂无人可匹配</p>
+  <p class="text-[12px] text-gray-500 mt-2 max-w-[240px] leading-relaxed">当前时段同店暂无搭子，建议换个时间段或稍后再试</p>
+  <a href="home.html" class="mt-8 h-12 px-8 inline-flex items-center justify-center rounded-xl border-2 border-primary/35 text-primary bg-lavender/60 font-semibold">返回修改条件</a>
+</main>
+</body>
+</html>

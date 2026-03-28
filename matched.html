@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{primary:'#7165D8',lavender:'#E8E6F9',ok:'#5BB98C'}}}}</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles/theme.css">
+</head>
+<body class="app-page min-h-full text-[14px] pb-24">
+<header class="app-header pt-12 pb-2 px-4 flex items-center gap-3">
+  <a href="me.html" class="text-gray-600 w-8"><i class="fa-solid fa-chevron-left"></i></a>
+  <h1 class="text-[18px] font-bold flex-1 text-center pr-8">我的搭子</h1>
+</header>
+<main class="p-4 space-y-3">
+  <p class="text-[12px] text-gray-500 px-1">当前有效的训练约定</p>
+  <a href="chat.html" class="block app-card p-4 active:opacity-95">
+    <div class="flex gap-3">
+      <img src="https://images.unsplash.com/photo-1548691905-57c90bb7a1e8?w=200&h=200&fit=crop" alt="" class="w-14 h-14 rounded-2xl object-cover">
+      <div class="flex-1 min-w-0">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-bold text-[16px]">阿晨</span>
+          <span class="text-[11px] px-2 py-0.5 rounded-full bg-lavender text-primary font-semibold">已匹配</span>
+        </div>
+        <p class="text-[12px] text-gray-500 mt-1">今晚 18:00–20:00 · 减脂</p>
+        <p class="text-[12px] text-primary font-medium mt-2">威尔士·徐汇店 <i class="fa-solid fa-chevron-right text-[10px]"></i></p>
+      </div>
+    </div>
+  </a>
+  <a href="chat.html" class="block app-card p-4">
+    <div class="flex gap-3">
+      <img src="https://images.unsplash.com/photo-1738690228108-fb39ea0f5e31?w=200&h=200&fit=crop" alt="" class="w-14 h-14 rounded-2xl object-cover">
+      <div class="flex-1 min-w-0">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-bold text-[16px]">小雨</span>
+          <span class="text-[11px] px-2 py-0.5 rounded-full bg-lavender text-primary font-semibold">已匹配</span>
+        </div>
+        <p class="text-[12px] text-gray-500 mt-1">明晚 19:00–21:00 · 增肌</p>
+        <p class="text-[12px] text-primary font-medium mt-2">进聊天 <i class="fa-solid fa-chevron-right text-[10px]"></i></p>
+      </div>
+    </div>
+  </a>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 z-40 app-tabbar flex justify-around py-2 pb-5 text-[11px] text-gray-400">
+  <a href="home.html" class="flex flex-col items-center gap-0.5 w-16"><i class="fa-solid fa-fire-flame-curved text-lg"></i>匹配</a>
+  <a href="me.html" class="flex flex-col items-center gap-0.5 w-16 text-primary font-semibold"><i class="fa-solid fa-user text-lg"></i>我的</a>
+</nav>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{primary:'#7165D8',lavender:'#E8E6F9',ok:'#5BB98C'},boxShadow:{soft:'0 12px 40px -12px rgba(113,101,216,0.14), 0 4px 14px rgba(0,0,0,0.06)'}}}}</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles/theme.css">
+</head>
+<body class="app-page min-h-full text-[14px]">
+<header class="app-header pt-12 pb-2 px-4 flex items-center gap-3">
+  <a href="match-list.html" class="text-gray-600 w-8"><i class="fa-solid fa-chevron-left"></i></a>
+  <h1 class="text-[18px] font-bold flex-1 text-center pr-8">搭子详情</h1>
+</header>
+<main class="p-4">
+  <div class="app-card p-6 text-center">
+    <img src="https://images.unsplash.com/photo-1548691905-57c90bb7a1e8?w=400&h=400&fit=crop" alt="" class="w-24 h-24 rounded-2xl object-cover mx-auto shadow-soft ring-4 ring-lavender/40">
+    <h2 class="text-[18px] font-bold mt-4">阿晨</h2>
+    <p class="text-[12px] text-gray-500 mt-1">威尔士·徐汇店</p>
+    <div class="mt-6 text-left space-y-4 border-t border-lavender/50 pt-5">
+      <div class="flex justify-between">
+        <span class="text-[12px] text-gray-500">健身频率</span>
+        <span class="font-medium">每周 4 次</span>
+      </div>
+      <div class="flex justify-between">
+        <span class="text-[12px] text-gray-500">训练目标</span>
+        <span class="font-semibold text-primary">减脂</span>
+      </div>
+    </div>
+  </div>
+</main>
+<div class="fixed bottom-0 left-0 right-0 z-40 p-4 app-tabbar">
+  <a href="chat.html" class="flex h-12 items-center justify-center rounded-xl bg-primary text-white font-semibold shadow-[0_12px_32px_-8px_rgba(113,101,216,0.45)]">一起练</a>
+</div>
+</body>
+</html>
